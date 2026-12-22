@@ -21,7 +21,7 @@ const MediaCard = ({ item, index = 0, onPlay }: MediaCardProps) => {
       initial={{ opacity: 0, y: 15 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      transition={{ duration: 0.35, delay: index * 0.08 }}
+      transition={{ duration: 0.35, delay: (index % 3) * 0.08 }}
       className="card-editorial group cursor-pointer"
       onClick={() => {
         if (item.type === "article") {
@@ -45,7 +45,7 @@ const MediaCard = ({ item, index = 0, onPlay }: MediaCardProps) => {
             </div>
           </div>
         </div>
-      ) : item.type === "facebook" ? (
+      ) : item.type === "facebook" || item.type === "video" ? (
         <div className="relative aspect-video mb-4 rounded-sm overflow-hidden bg-secondary flex items-center justify-center">
           {item.thumbnail ? (
             <img

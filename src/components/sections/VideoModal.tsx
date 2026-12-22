@@ -13,6 +13,12 @@ const getYouTubeId = (url: string): string | null => {
   return match ? match[1] : null;
 };
 
+// Rispetta il minuto di partenza indicato nel link (es. &t=263s).
+const getYouTubeStart = (url: string): string => {
+  const match = url.match(/[?&]t=(\d+)/);
+  return match ? `&start=${match[1]}` : "";
+};
+
 // Il player Facebook installa cookie di terze parti: si carica solo dopo il consenso.
 const FacebookEmbed = ({ item }: { item: MediaItem }) => {
   const [allowed, setAllowed] = useState(() => getCookieConsent() === "accepted");
@@ -82,7 +88,7 @@ const VideoModal = ({ item, onClose }: VideoModalProps) => (
           initial={{ scale: 0.9, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           exit={{ scale: 0.9, opacity: 0 }}
-          className="relative w-full max-w-4xl aspect-video bg-foreground rounded-sm overflow-hidden"
+          className="relative w-full max-w-4xl aspect-video bg-foreground rounded-sm"
           onClick={(e) => e.stopPropagation()}
         >
           <button
@@ -94,12 +100,23 @@ const VideoModal = ({ item, onClose }: VideoModalProps) => (
           </button>
           {item.type === "youtube" && getYouTubeId(item.url) && (
             <iframe
-              src={`https://www.youtube-nocookie.com/embed/${getYouTubeId(item.url)}?autoplay=1`}
+              src={`https://www.youtube-nocookie.com/embed/${getYouTubeId(item.url)}?autoplay=1${getYouTubeStart(item.url)}`}
               title={item.title}
               className="w-full h-full"
               allow="autoplay; encrypted-media"
               allowFullScreen
               loading="lazy"
+            />
+          )}
+          {item.type === "video" && (
+            <video
+              src={item.url}
+              poster={item.thumbnail}
+              title={item.title}
+              className="w-full h-full"
+              controls
+              autoPlay
+              playsInline
             />
           )}
           {item.type === "facebook" && <FacebookEmbed item={item} />}

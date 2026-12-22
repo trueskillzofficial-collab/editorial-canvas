@@ -34,6 +34,7 @@ import coverTempoCheVa from '@/assets/covers/tempo_che_va.png';
 import coverViveAmore from '@/assets/covers/vive_l_amore.png';
 
 import thumbFacebookVideo from '@/assets/bio/nello_studio.jpg';
+import thumbPieroPierPaolo from '@/assets/eventi/video_piero_pier_paolo.jpg';
 
 export const getSiteSettings = (): SiteSettings => ({
   siteName: "Nicola Prebenna",
@@ -137,6 +138,12 @@ export const getEvents = (): Event[] => [
 ];
 
 export const getMediaItems = (): MediaItem[] => [
+  { id: 21, title: "Da Piero a Pier Paolo", description: "Nicola Prebenna presenta l'evento ideato dal regista Alessandro Perrella: Piero della Francesca e il “Vangelo secondo Matteo” di Pasolini.", url: "/video/da-piero-a-pier-paolo.mp4", type: "video", thumbnail: thumbPieroPierPaolo },
+  { id: 22, title: "“Vulnera Temporis” a Biogem – Canale 58", description: "Le ferite della storia nelle poesie di Nicola Prebenna: il servizio sulla presentazione a Biogem.", url: "https://www.youtube.com/watch?v=0uWqYeKBROo", type: "youtube" },
+  { id: 23, title: "“L'altra faccia della luna” a Biogem – Canale 58", description: "La presentazione della silloge a Biogem.", url: "https://www.youtube.com/watch?v=y-heY5_PqO4", type: "youtube" },
+  { id: 24, title: "“Vulnera Temporis” – Il Plurale WebTV", description: "Il servizio de Il Plurale dedicato a Vulnera Temporis.", url: "https://www.youtube.com/watch?v=S9LKFlmG0tg&t=258s", type: "youtube" },
+  { id: 25, title: "“Incontro con Dante” all'Ariano International Film Festival", description: "Nicola Prebenna presenta il suo Dante all'AIFF.", url: "https://www.youtube.com/watch?v=QbbeXMcDSm4&t=263s", type: "youtube" },
+  { id: 26, title: "“Scia d'emozioni” di Cristina Giammito – Canale 58", description: "La presentazione delle poesie di Cristina Giammito.", url: "https://www.youtube.com/watch?v=GELWwTVjdjU", type: "youtube" },
   { id: 1, title: "Intervista su Umberto Eco – Canale 58", description: "Riflessioni sull'opera e il pensiero di Umberto Eco.", url: "https://www.youtube.com/watch?v=Lxcu32rkk0o", type: "youtube" },
   { id: 2, title: "Serata Letteraria a Zungoli", description: "Evento culturale con reading e dibattito. Dal min. 8:00 alla fine.", url: "https://www.youtube.com/watch?v=3B1KTEwYgyE", type: "youtube" },
   { id: 3, title: "Intervista su Parzanese – TG News", description: "Intervista sulla figura del poeta P.P. Parzanese.", url: "https://youtu.be/C7a4FVR6-BE", type: "youtube" },

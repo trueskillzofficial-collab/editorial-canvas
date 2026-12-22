@@ -22,6 +22,16 @@ import teatroGiuliettaRomeo1 from "@/assets/eventi/teatro_giulietta_romeo_1.jpg"
 import teatroGiuliettaRomeo2 from "@/assets/eventi/teatro_giulietta_romeo_2.jpg";
 import teatroIlMulatto from "@/assets/eventi/teatro_il_mulatto.jpg";
 import teatroSpiaggeLuce from "@/assets/eventi/teatro_spiagge_luce.jpg";
+import premioFragmina from "@/assets/bio/premio_fragmina_verzella.jpg";
+import premioMurazzi from "@/assets/bio/premio_murazzi.jpg";
+import premioFortunaBari from "@/assets/bio/premio_fortuna_bari.jpg";
+import premioSilarus from "@/assets/bio/premio_silarus.jpg";
+import firenzePalazzoVecchio from "@/assets/bio/firenze_palazzo_vecchio.jpg";
+import istitutoPolacco from "@/assets/bio/istituto_polacco.jpg";
+import circoloLettori from "@/assets/bio/circolo_lettori.jpg";
+import conSantinato from "@/assets/bio/con_santinato.jpg";
+import conCovotta from "@/assets/bio/con_covotta.jpg";
+import conVitoMelito from "@/assets/bio/con_vito_melito.jpg";
 
 const presentazioni: GalleryPhoto[] = [
   { src: presComePer, alt: "Presentazione di Come per acqua cupa", caption: "Presentazione di “Come per acqua cupa”" },
@@ -35,6 +45,19 @@ const presentazioni: GalleryPhoto[] = [
   { src: presLibroMuseo, alt: "Presentazione di un libro al museo", caption: "Presentazione di un libro al museo" },
   { src: rotary, alt: "Incontro Rotary 2026 su letteratura, vita e umanità", caption: "Incontro Rotary: letteratura, vita e umanità" },
   { src: manifestoAlatri, alt: "Manifesto del viaggio nei dintorni di Alatri", caption: "Manifesto “Viaggio nei dintorni”, Alatri" },
+];
+
+const premiIncontri: GalleryPhoto[] = [
+  { src: premioFragmina, alt: "Nicola Prebenna a Verzella per il 1° Premio a Fragmina", caption: "1° Premio per “Fragmina”, Verzella (CT)" },
+  { src: premioMurazzi, alt: "Con il Presidente del Premio I Murazzi, S. Gros-Pietro", caption: "Con il Presidente del Premio I Murazzi, S. Gros-Pietro" },
+  { src: firenzePalazzoVecchio, alt: "Premiato a Firenze, Palazzo Vecchio", caption: "Premiato a Firenze, Palazzo Vecchio" },
+  { src: conSantinato, alt: "Al Circolo dei Lettori di Torino con il poeta A. Santinato", caption: "Torino, Circolo dei Lettori, con il poeta A. Santinato" },
+  { src: circoloLettori, alt: "Al Circolo dei Lettori con M.L. De Stefano, traduttrice, e amici", caption: "Al Circolo dei Lettori, con M.L. De Stefano, traduttrice, e amici" },
+  { src: premioSilarus, alt: "Targa del Premio Silarus 2018", caption: "Premio Silarus, 2018" },
+  { src: conCovotta, alt: "Con Andrea Covotta", caption: "Con Andrea Covotta" },
+  { src: istitutoPolacco, alt: "All'Istituto Polacco con Krupka e Di Lieto", caption: "All'Istituto Polacco, con Krupka e Di Lieto" },
+  { src: premioFortunaBari, alt: "Premio Fortuna d'Autore a Bari con G. Angeli", caption: "Premio Fortuna d'Autore, Bari, con G. Angeli" },
+  { src: conVitoMelito, alt: "Di ritorno da un premio vinto dal maratoneta Vito Melito", caption: "Di ritorno da un premio vinto dal maratoneta Vito Melito" },
 ];
 
 const teatro: GalleryPhoto[] = [
@@ -62,7 +85,11 @@ const Media = () => {
         <PhotoGallery photos={presentazioni} />
       </SectionBlock>
 
-      <SectionBlock title="Teatro Parzanesiano" subtitle="Le opere teatrali di Pietro Paolo Parzanese in scena">
+      <SectionBlock title="Premi e incontri" subtitle="Riconoscimenti, amici e compagni di strada">
+        <PhotoGallery photos={premiIncontri} />
+      </SectionBlock>
+
+      <SectionBlock variant="alternate" title="Teatro Parzanesiano" subtitle="Le opere teatrali di Pietro Paolo Parzanese in scena">
         <PhotoGallery photos={teatro} columns="columns-1 sm:columns-2 lg:columns-4" />
       </SectionBlock>
 

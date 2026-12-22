@@ -74,12 +74,10 @@ const Index = () => {
       <SectionBlock variant="alternate" title="Eventi & Media" subtitle="Interviste, presentazioni, eventi e contenuti video">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {mediaItems.map((item, i) => {
-            const videoId = item.url.includes("youtu")
-              ? item.url.split(/[/=]/).pop()
-              : null;
+            const videoId = item.url.match(/(?:youtu\.be\/|youtube\.com\/watch\?v=)([^&#]+)/)?.[1];
             const thumb = videoId
               ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`
-              : undefined;
+              : item.thumbnail;
 
             return (
               <motion.div

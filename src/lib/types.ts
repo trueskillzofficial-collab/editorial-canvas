@@ -38,7 +38,7 @@ export interface MediaItem {
   title: string;
   description: string;
   url: string;
-  type: 'youtube' | 'facebook' | 'article';
+  type: 'youtube' | 'facebook' | 'article' | 'video';
   thumbnail?: string;
 }
 

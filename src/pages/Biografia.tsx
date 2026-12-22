@@ -31,6 +31,7 @@ import premio13 from "@/assets/premi/premio_13.png";
 import premio14 from "@/assets/premi/premio_14.png";
 import premio15 from "@/assets/premi/premio_15.png";
 import PhotoGallery, { type GalleryPhoto } from "@/components/sections/PhotoGallery";
+import premioFragmina from "@/assets/bio/premio_fragmina_verzella.jpg";
 import premioMurazzi from "@/assets/bio/premio_murazzi.jpg";
 import premioEmanuele from "@/assets/bio/premio_emanuele.jpg";
 import premioAulla from "@/assets/bio/premio_aulla.jpg";
@@ -47,6 +48,7 @@ import conCovotta from "@/assets/bio/con_covotta.jpg";
 import conVitoMelito from "@/assets/bio/con_vito_melito.jpg";
 
 const premiImages: GalleryPhoto[] = [
+  { src: premioFragmina, alt: "Nicola Prebenna a Verzella per il 1° Premio a Fragmina", caption: "1° Premio per “Fragmina”, Verzella (CT)" },
   { src: premioFortunaBari, alt: "Premio Fortuna d'Autore a Bari", caption: "Premio Fortuna d'Autore, Bari, con G. Angeli" },
   { src: premioSilarus, alt: "Premio Silarus 2018", caption: "Premio Silarus, 2018" },
   { src: premioMurazzi, alt: "Premio I Murazzi con S. Gros-Pietro", caption: "Premio I Murazzi, con il Presidente S. Gros-Pietro" },
