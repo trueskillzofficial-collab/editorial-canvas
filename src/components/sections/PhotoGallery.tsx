@@ -1,7 +1,9 @@
-import { motion } from "framer-motion";
 
 export interface GalleryPhoto {
   src: string;
+  /** Dimensioni reali: riservano lo spazio ed evitano salti mentre la foto si carica */
+  width: number;
+  height: number;
   alt: string;
   caption?: string;
 }
@@ -18,18 +20,16 @@ const PhotoGallery = ({
 }: PhotoGalleryProps) => (
   <div className={`${columns} gap-6`}>
     {photos.map((photo, i) => (
-      <motion.figure
+      <figure
         key={photo.src}
-        initial={{ opacity: 0, y: 12 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-        transition={{ duration: 0.35, delay: (i % 3) * 0.08 }}
         className="mb-6 break-inside-avoid"
       >
         <img
           src={photo.src}
+          width={photo.width}
+          height={photo.height}
           alt={photo.alt}
-          className="w-full rounded-sm shadow-lg"
+          className="w-full h-auto rounded-sm shadow-lg"
           loading="lazy"
         />
         {photo.caption && (
@@ -37,7 +37,7 @@ const PhotoGallery = ({
             {photo.caption}
           </figcaption>
         )}
-      </motion.figure>
+      </figure>
     ))}
   </div>
 );

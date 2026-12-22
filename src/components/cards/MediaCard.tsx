@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import type { MediaItem } from "@/lib/types";
 import { Play, Film, ExternalLink } from "lucide-react";
 
@@ -17,11 +16,7 @@ const MediaCard = ({ item, index = 0, onPlay }: MediaCardProps) => {
   const ytId = item.type === "youtube" ? getYouTubeId(item.url) : null;
 
   return (
-    <motion.article
-      initial={{ opacity: 0, y: 15 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      transition={{ duration: 0.35, delay: (index % 3) * 0.08 }}
+    <article
       className="card-editorial group cursor-pointer"
       onClick={() => {
         if (item.type === "article") {
@@ -70,7 +65,7 @@ const MediaCard = ({ item, index = 0, onPlay }: MediaCardProps) => {
       ) : null}
       <h3 className="text-display text-lg font-semibold text-foreground mb-2">{item.title}</h3>
       <p className="prose-editorial text-sm">{item.description}</p>
-    </motion.article>
+    </article>
   );
 };
 

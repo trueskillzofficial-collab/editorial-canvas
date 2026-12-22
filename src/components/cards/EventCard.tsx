@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import type { Event } from "@/lib/types";
 import { Calendar, Award, Presentation } from "lucide-react";
 
@@ -17,11 +16,7 @@ const EventCard = ({ event, index = 0 }: EventCardProps) => {
   const Icon = iconMap[event.type] || Calendar;
 
   return (
-    <motion.article
-      initial={{ opacity: 0, y: 15 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      transition={{ duration: 0.35, delay: index * 0.08 }}
+    <article
       className="card-editorial"
     >
       <div className="flex items-center gap-3 mb-3">
@@ -33,7 +28,7 @@ const EventCard = ({ event, index = 0 }: EventCardProps) => {
         <p className="text-xs text-muted-foreground mb-2">{event.location}</p>
       )}
       <p className="prose-editorial text-sm">{event.description}</p>
-    </motion.article>
+    </article>
   );
 };
 

@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import Layout from "@/components/layout/Layout";
 import SectionBlock from "@/components/sections/SectionBlock";
 import { getReviews } from "@/lib/data";
@@ -24,12 +23,8 @@ const Recensioni = () => {
               {reviews
                 .filter((r) => r.work === work)
                 .map((review, i) => (
-                  <motion.blockquote
+                  <blockquote
                     key={review.id}
-                    initial={{ opacity: 0, y: 10 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-                    transition={{ duration: 0.35, delay: i * 0.08 }}
                     className="card-editorial"
                   >
                     <p className="text-body text-sm md:text-base italic leading-relaxed text-foreground/80 mb-4">
@@ -42,7 +37,7 @@ const Recensioni = () => {
                         <span className="text-xs text-muted-foreground">– {review.role}</span>
                       )}
                     </footer>
-                  </motion.blockquote>
+                  </blockquote>
                 ))}
             </div>
           </div>

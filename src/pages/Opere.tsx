@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { motion } from "framer-motion";
 import Layout from "@/components/layout/Layout";
 import SectionBlock from "@/components/sections/SectionBlock";
 import BookCover from "@/components/cards/BookCover";
@@ -40,19 +39,15 @@ const Opere = () => {
 
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
               {grouped[genre].map((work, i) => (
-                <motion.div
+                <div
                   key={work.id}
-                  initial={{ opacity: 0, y: 15 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-                  transition={{ duration: 0.35, delay: i * 0.04 }}
                   className="flex flex-col items-center text-center gap-3 cursor-pointer group"
                   onClick={() => setSelectedWork(work)}
                 >
                   <div className="transition-transform duration-200 group-hover:scale-105">
                     <BookCover work={work} index={work.id} size="md" />
                   </div>
-                </motion.div>
+                </div>
               ))}
             </div>
           </div>

@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import type { Work } from "@/lib/types";
 import { BookOpen } from "lucide-react";
 
@@ -8,11 +7,7 @@ interface WorkCardProps {
 }
 
 const WorkCard = ({ work, index = 0 }: WorkCardProps) => (
-  <motion.article
-    initial={{ opacity: 0, y: 10 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-    transition={{ duration: 0.35, delay: index * 0.08 }}
+  <article
     className="card-editorial group"
   >
     <div className="flex items-start gap-4 mb-4">
@@ -30,7 +25,7 @@ const WorkCard = ({ work, index = 0 }: WorkCardProps) => (
       </div>
     </div>
     <p className="prose-editorial text-sm">{work.description}</p>
-  </motion.article>
+  </article>
 );
 
 export default WorkCard;

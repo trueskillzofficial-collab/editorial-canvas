@@ -142,7 +142,7 @@
   }
 
   .card-editorial {
-    @apply bg-card border border-border rounded-sm p-6 md:p-8 transition-all duration-300;
+    @apply bg-card border border-border rounded-sm p-6 md:p-8 transition-[color,background-color,border-color,box-shadow] duration-300;
   }
 
   .card-editorial:hover {
@@ -152,7 +152,7 @@
 
   .btn-editorial {
     font-family: var(--font-body);
-    @apply inline-flex items-center gap-2 px-8 py-3 text-sm font-medium tracking-widest uppercase transition-all duration-300 border;
+    @apply inline-flex items-center gap-2 px-8 py-3 text-sm font-medium tracking-widest uppercase transition-[color,background-color,border-color,box-shadow] duration-300 border;
     border-color: hsl(var(--foreground));
     color: hsl(var(--foreground));
     background: transparent;
@@ -165,7 +165,7 @@
 
   .btn-editorial-filled {
     font-family: var(--font-body);
-    @apply inline-flex items-center gap-2 px-8 py-3 text-sm font-medium tracking-widest uppercase transition-all duration-300;
+    @apply inline-flex items-center gap-2 px-8 py-3 text-sm font-medium tracking-widest uppercase transition-[color,background-color,border-color,box-shadow] duration-300;
     background: hsl(var(--foreground));
     color: hsl(var(--background));
   }

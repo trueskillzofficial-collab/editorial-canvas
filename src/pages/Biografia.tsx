@@ -48,24 +48,24 @@ import conCovotta from "@/assets/bio/con_covotta.jpg";
 import conVitoMelito from "@/assets/bio/con_vito_melito.jpg";
 
 const premiImages: GalleryPhoto[] = [
-  { src: premioFragmina, alt: "Nicola Prebenna a Verzella per il 1° Premio a Fragmina", caption: "1° Premio per “Fragmina”, Verzella (CT)" },
-  { src: premioFortunaBari, alt: "Premio Fortuna d'Autore a Bari", caption: "Premio Fortuna d'Autore, Bari, con G. Angeli" },
-  { src: premioSilarus, alt: "Premio Silarus 2018", caption: "Premio Silarus, 2018" },
-  { src: premioMurazzi, alt: "Premio I Murazzi con S. Gros-Pietro", caption: "Premio I Murazzi, con il Presidente S. Gros-Pietro" },
-  { src: premioAulla, alt: "Notizia del premio ad Aulla", caption: "La notizia del premio ad Aulla" },
-  { src: premioEmanuele, alt: "Emanuele ritira il premio per Nicola Prebenna", caption: "Emanuele ritira il premio a nome del nonno" },
+  { src: premioFragmina, width: 306, height: 456, alt: "Nicola Prebenna a Verzella per il 1° Premio a Fragmina", caption: "1° Premio per “Fragmina”, Verzella (CT)" },
+  { src: premioFortunaBari, width: 960, height: 1600, alt: "Premio Fortuna d'Autore a Bari", caption: "Premio Fortuna d'Autore, Bari, con G. Angeli" },
+  { src: premioSilarus, width: 1600, height: 960, alt: "Premio Silarus 2018", caption: "Premio Silarus, 2018" },
+  { src: premioMurazzi, width: 1600, height: 1066, alt: "Premio I Murazzi con S. Gros-Pietro", caption: "Premio I Murazzi, con il Presidente S. Gros-Pietro" },
+  { src: premioAulla, width: 1600, height: 960, alt: "Notizia del premio ad Aulla", caption: "La notizia del premio ad Aulla" },
+  { src: premioEmanuele, width: 640, height: 480, alt: "Emanuele ritira il premio per Nicola Prebenna", caption: "Emanuele ritira il premio a nome del nonno" },
 ];
 
 const incontriImages: GalleryPhoto[] = [
-  { src: bonitoLectioDante, alt: "Lectio su Dante a Bonito", caption: "Lectio su Dante, a Bonito" },
-  { src: circoloLettori, alt: "Al Circolo dei Lettori con M. Luigia, Pierino e N. Alborelli", caption: "Al Circolo dei Lettori, con M. Luigia, Pierino e N. Alborelli" },
-  { src: conSantinato, alt: "Con il poeta A. Santinato", caption: "Con il poeta A. Santinato" },
-  { src: conCovotta, alt: "Con Andrea Covotta", caption: "Con Andrea Covotta" },
-  { src: conVitoMelito, alt: "Con Vito Melito e Salvatore", caption: "Con Vito Melito e Salvatore" },
-  { src: istitutoPolacco, alt: "All'Istituto Polacco con Krupka e Di Lieto", caption: "All'Istituto Polacco, con Krupka e Di Lieto" },
-  { src: yadVashem, alt: "Allo Yad Vashem, Gerusalemme", caption: "Allo Yad Vashem, Gerusalemme" },
-  { src: firenzePalazzoVecchio, alt: "A Firenze, Palazzo Vecchio", caption: "A Firenze, Palazzo Vecchio" },
-  { src: capriGita, alt: "Gita scolastica a Capri, 1996", caption: "Gita scolastica a Capri, 1996" },
+  { src: bonitoLectioDante, width: 1200, height: 1599, alt: "Lectio su Dante a Bonito", caption: "Lectio su Dante, a Bonito" },
+  { src: circoloLettori, width: 872, height: 654, alt: "Al Circolo dei Lettori con M. Luigia, Pierino e N. Alborelli", caption: "Al Circolo dei Lettori, con M. Luigia, Pierino e N. Alborelli" },
+  { src: conSantinato, width: 1600, height: 1066, alt: "Con il poeta A. Santinato", caption: "Con il poeta A. Santinato" },
+  { src: conCovotta, width: 1080, height: 603, alt: "Con Andrea Covotta", caption: "Con Andrea Covotta" },
+  { src: conVitoMelito, width: 1200, height: 1600, alt: "Con Vito Melito e Salvatore", caption: "Con Vito Melito e Salvatore" },
+  { src: istitutoPolacco, width: 490, height: 654, alt: "All'Istituto Polacco con Krupka e Di Lieto", caption: "All'Istituto Polacco, con Krupka e Di Lieto" },
+  { src: yadVashem, width: 483, height: 643, alt: "Allo Yad Vashem, Gerusalemme", caption: "Allo Yad Vashem, Gerusalemme" },
+  { src: firenzePalazzoVecchio, width: 1600, height: 2844, alt: "A Firenze, Palazzo Vecchio", caption: "A Firenze, Palazzo Vecchio" },
+  { src: capriGita, width: 1599, height: 899, alt: "Gita scolastica a Capri, 1996", caption: "Gita scolastica a Capri, 1996" },
 ];
 
 const premiCarousel = [premio2, premio3, premio4, premio5, premio6, premio7, premio8, premio9, premio10, premio11, premio12, premio13, premio14, premio15];
@@ -217,21 +217,21 @@ const premiPerOpera: { opera: string; premi: string[] }[] = [
 ];
 
 const bioImages = [
-  { src: imgStudio, alt: "Nicola Prebenna nel suo studio", caption: "Nel suo studio, tra i libri" },
-  { src: imgInVilla, alt: "Nicola Prebenna con A. Giorgione", caption: "Con A. Giorgione" },
-  { src: imgPresentazione, alt: "Nicola Prebenna durante una presentazione", caption: "Presentazione letteraria" },
-  { src: imgPoetessa, alt: "Con la poetessa greca M. Dalmati e Vocou", caption: "da destra in senso antiorario: Nicola Prebenna, Margherita Dalmati, la Sig.a Prebenna, Elena Vocou della Scuola Italiana di Atene." },
-  { src: imgVarsavia, alt: "All'Istituto Italiano di Cultura di Varsavia", caption: "All'Istituto Italiano di Cultura di Varsavia, dietro da sx il prof. Paveu Krupka, traduttore, e il Direttore dell’IIC di Varsavia, Prof. Giulio Molisani, avanti da sx: Ugo Piscopo, poeta e critico letterario, Nicola Prebenna, il poeta Sangiuliano e il Prof. Piotr Salwa dell’Università di Varsavia." },
-  { src: imgDickinson, alt: "Premio Emily Dickinson", caption: "Premio Internazionale Emily Dickinson – 1° Classificato" },
-  { src: imgCasentino, alt: "Premio Casentino a Poppi", caption: "Premio Letterario del Casentino, Poppi" },
-  { src: imgFortuna, alt: "Premio Fortuna d'Autore a Bari", caption: "Premio Fortuna d'Autore, Bari" },
+  { src: imgStudio, width: 681, height: 681, alt: "Nicola Prebenna nel suo studio", caption: "Nel suo studio, tra i libri" },
+  { src: imgInVilla, width: 502, height: 485, alt: "Nicola Prebenna con A. Giorgione", caption: "Con A. Giorgione" },
+  { src: imgPresentazione, width: 1920, height: 1442, alt: "Nicola Prebenna durante una presentazione", caption: "Presentazione letteraria" },
+  { src: imgPoetessa, width: 1920, height: 1303, alt: "Con la poetessa greca M. Dalmati e Vocou", caption: "da destra in senso antiorario: Nicola Prebenna, Margherita Dalmati, la Sig.a Prebenna, Elena Vocou della Scuola Italiana di Atene." },
+  { src: imgVarsavia, width: 1920, height: 1440, alt: "All'Istituto Italiano di Cultura di Varsavia", caption: "All'Istituto Italiano di Cultura di Varsavia, dietro da sx il prof. Paveu Krupka, traduttore, e il Direttore dell’IIC di Varsavia, Prof. Giulio Molisani, avanti da sx: Ugo Piscopo, poeta e critico letterario, Nicola Prebenna, il poeta Sangiuliano e il Prof. Piotr Salwa dell’Università di Varsavia." },
+  { src: imgDickinson, width: 875, height: 901, alt: "Premio Emily Dickinson", caption: "Premio Internazionale Emily Dickinson – 1° Classificato" },
+  { src: imgCasentino, width: 640, height: 480, alt: "Premio Casentino a Poppi", caption: "Premio Letterario del Casentino, Poppi" },
+  { src: imgFortuna, width: 960, height: 640, alt: "Premio Fortuna d'Autore a Bari", caption: "Premio Fortuna d'Autore, Bari" },
 ];
 
 const alunniImages = [
-  { src: imgAlunni1, alt: "Con gli alunni in gita", caption: "Con gli alunni" },
-  { src: imgAlunni2, alt: "Con una classe di alunni", caption: "Con una classe di alunni" },
-  { src: imgAlunni3, alt: "Con gli studenti sui gradini", caption: "Con gli studenti" },
-  { src: imgNaxos, alt: "Nicola Prebenna a Naxos", caption: "A Naxos, Grecia" },
+  { src: imgAlunni1, width: 1004, height: 566, alt: "Con gli alunni in gita", caption: "Con gli alunni" },
+  { src: imgAlunni2, width: 889, height: 645, alt: "Con una classe di alunni", caption: "Con una classe di alunni" },
+  { src: imgAlunni3, width: 1004, height: 712, alt: "Con gli studenti sui gradini", caption: "Con gli studenti" },
+  { src: imgNaxos, width: 1920, height: 1440, alt: "Nicola Prebenna a Naxos", caption: "A Naxos, Grecia" },
 ];
 
 const Biografia = () => {
@@ -273,34 +273,28 @@ const Biografia = () => {
       {/* Editorial photo spread - first pair */}
       <SectionBlock variant="alternate">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-            transition={{ duration: 0.4 }}
-          >
+          <div>
             <img
               src={bioImages[0].src}
+              width={bioImages[0].width}
+              height={bioImages[0].height}
               alt={bioImages[0].alt}
-              className="w-full rounded-sm shadow-lg object-cover"
+              className="w-full h-auto rounded-sm shadow-lg object-cover"
               loading="lazy"
             />
             <p className="text-xs text-muted-foreground italic mt-3">{bioImages[0].caption}</p>
-          </motion.div>
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-            transition={{ duration: 0.4, delay: 0.1 }}
-          >
+          </div>
+          <div>
             <img
               src={bioImages[1].src}
+              width={bioImages[1].width}
+              height={bioImages[1].height}
               alt={bioImages[1].alt}
-              className="w-full rounded-sm shadow-lg object-cover"
+              className="w-full h-auto rounded-sm shadow-lg object-cover"
               loading="lazy"
             />
             <p className="text-xs text-muted-foreground italic mt-3">{bioImages[1].caption}</p>
-          </motion.div>
+          </div>
         </div>
       </SectionBlock>
 
@@ -311,21 +305,19 @@ const Biografia = () => {
 
       {/* Full-width editorial image */}
       <SectionBlock variant="alternate">
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-          transition={{ duration: 0.4 }}
+        <div
           className="max-w-3xl mx-auto"
         >
           <img
             src={bioImages[2].src}
+            width={bioImages[2].width}
+            height={bioImages[2].height}
             alt={bioImages[2].alt}
-            className="w-full rounded-sm shadow-lg object-cover"
+            className="w-full h-auto rounded-sm shadow-lg object-cover"
             loading="lazy"
           />
           <p className="text-xs text-muted-foreground italic mt-3 text-center">{bioImages[2].caption}</p>
-        </motion.div>
+        </div>
       </SectionBlock>
 
       {/* International experiences - image + text */}
@@ -346,32 +338,26 @@ const Biografia = () => {
               Alla Dalmati ha dedicato un saggio pubblicato sulla rivista filologica greca Parnassos.
             </p>
           </div>
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-            transition={{ duration: 0.4 }}
+          <div
             className="md:col-span-2"
           >
             <img
               src={bioImages[3].src}
+              width={bioImages[3].width}
+              height={bioImages[3].height}
               alt={bioImages[3].alt}
-              className="w-full rounded-sm shadow-lg object-cover"
+              className="w-full h-auto rounded-sm shadow-lg object-cover"
               loading="lazy"
             />
             <p className="text-xs text-muted-foreground italic mt-3">{bioImages[3].caption}</p>
-          </motion.div>
+          </div>
         </div>
 
         {/* Foto con alunni */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mt-12">
           {alunniImages.map((img, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-              transition={{ duration: 0.35, delay: i * 0.08 }}
             >
               <img
                 src={img.src}
@@ -380,28 +366,26 @@ const Biografia = () => {
                 loading="lazy"
               />
               <p className="text-xs text-muted-foreground italic mt-3">{img.caption}</p>
-            </motion.div>
+            </div>
           ))}
         </div>
       </SectionBlock>
 
       {/* Varsavia full-width */}
       <SectionBlock variant="alternate">
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-          transition={{ duration: 0.4 }}
+        <div
           className="max-w-4xl mx-auto"
         >
           <img
             src={bioImages[4].src}
+            width={bioImages[4].width}
+            height={bioImages[4].height}
             alt={bioImages[4].alt}
-            className="w-full rounded-sm shadow-lg object-cover"
+            className="w-full h-auto rounded-sm shadow-lg object-cover"
             loading="lazy"
           />
           <p className="text-xs text-muted-foreground italic mt-3 text-center">{bioImages[4].caption}</p>
-        </motion.div>
+        </div>
       </SectionBlock>
 
       {/* Incontri e Luoghi */}
@@ -412,11 +396,7 @@ const Biografia = () => {
 
       {/* Awards gallery + list */}
       <SectionBlock title="Premi e Riconoscimenti">
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-          transition={{ duration: 0.4 }}
+        <div
           className="text-center -mt-8 mb-12 max-w-3xl mx-auto"
         >
           <p className="text-display text-2xl md:text-3xl font-semibold text-gold mb-6">
@@ -425,17 +405,13 @@ const Biografia = () => {
           <p className="text-base md:text-lg text-foreground leading-relaxed">
             Molti sono i premi che gli sono stati attribuiti. Vengono di seguito riportati solo quelli relativi alle sillogi poetiche. Successivamente sono presentate foto di alcuni premi.
           </p>
-        </motion.div>
+        </div>
 
         {/* Awards grouped by work */}
         <div className="max-w-3xl mx-auto space-y-10 mb-16">
           {premiPerOpera.map((gruppo, gi) => (
-            <motion.div
+            <div
               key={gi}
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-              transition={{ duration: 0.35 }}
             >
               <h3 className="text-display text-lg md:text-xl font-semibold text-foreground uppercase tracking-wide mb-1">
                 {gruppo.opera} <span className="text-gold">— Premi conseguiti</span>
@@ -449,19 +425,15 @@ const Biografia = () => {
                   </li>
                 ))}
               </ul>
-            </motion.div>
+            </div>
           ))}
         </div>
 
         {/* Foto premi (precedentemente sopra) ora dopo l'elenco */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-4">
           {bioImages.slice(5).map((img, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-              transition={{ duration: 0.35, delay: i * 0.08 }}
             >
               <img
                 src={img.src}
@@ -470,7 +442,7 @@ const Biografia = () => {
                 loading="lazy"
               />
               <p className="text-xs text-muted-foreground italic mt-3">{img.caption}</p>
-            </motion.div>
+            </div>
           ))}
         </div>
 

@@ -1,5 +1,4 @@
 import { useRef } from "react";
-import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import BookCover from "@/components/cards/BookCover";
 import type { Work } from "@/lib/types";
@@ -45,12 +44,8 @@ const BooksCarousel = ({ works }: BooksCarouselProps) => {
         style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
       >
         {works.map((work, i) => (
-          <motion.div
+          <div
             key={work.id}
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-            transition={{ duration: 0.35, delay: i * 0.05 }}
             className="snap-start shrink-0 flex flex-col items-center gap-3 w-44"
           >
             <BookCover work={work} index={i} size="md" />
@@ -60,7 +55,7 @@ const BooksCarousel = ({ works }: BooksCarouselProps) => {
               </h3>
               <p className="text-xs text-muted-foreground mt-1">{work.year}</p>
             </div>
-          </motion.div>
+          </div>
         ))}
       </div>
     </div>

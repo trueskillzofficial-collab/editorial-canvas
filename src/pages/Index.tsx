@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 import { ArrowRight, Play } from "lucide-react";
 import { useState } from "react";
 import Layout from "@/components/layout/Layout";
@@ -80,12 +79,8 @@ const Index = () => {
               : item.thumbnail;
 
             return (
-              <motion.div
+              <div
                 key={item.id}
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-                transition={{ duration: 0.4, delay: i * 0.08 }}
                 className="card-editorial cursor-pointer group"
                 onClick={() => setActiveVideo(item)}
               >
@@ -99,7 +94,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-display text-sm font-semibold text-foreground mb-1">{item.title}</h3>
                 <p className="text-xs text-muted-foreground line-clamp-2">{item.description}</p>
-              </motion.div>
+              </div>
             );
           })}
         </div>
@@ -114,12 +109,8 @@ const Index = () => {
       <SectionBlock variant="alternate" title="Dalla Critica" subtitle="Cosa dicono i critici">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {reviews.map((review, i) => (
-            <motion.blockquote
+            <blockquote
               key={review.id}
-              initial={{ opacity: 0, y: 15 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-              transition={{ duration: 0.4, delay: i * 0.1 }}
               className="card-editorial text-center"
             >
               <p className="text-body text-sm md:text-base italic leading-relaxed text-foreground/80 mb-4">
@@ -129,7 +120,7 @@ const Index = () => {
                 <cite className="text-sm font-medium text-foreground not-italic">{review.author}</cite>
                 <p className="text-xs text-muted-foreground mt-1">su <em>{review.work}</em></p>
               </footer>
-            </motion.blockquote>
+            </blockquote>
           ))}
         </div>
         <div className="text-center mt-10">

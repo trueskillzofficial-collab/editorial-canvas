@@ -1,6 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 import { Calendar } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import SectionBlock from "@/components/sections/SectionBlock";
@@ -51,12 +50,8 @@ const Blog = () => {
         {posts && posts.length > 0 && (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {posts.map((post, i) => (
-              <motion.article
+              <article
                 key={post.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.05, duration: 0.4 }}
               >
                 <Link
                   to={`/blog/${post.slug}`}
@@ -95,7 +90,7 @@ const Blog = () => {
                     </p>
                   </div>
                 </Link>
-              </motion.article>
+              </article>
             ))}
           </div>
         )}
