@@ -17,7 +17,7 @@ const EventCard = ({ event, index = 0 }: EventCardProps) => {
 
   return (
     <article
-      className="card-editorial"
+      className="reveal card-editorial"
     >
       <div className="flex items-center gap-3 mb-3">
         <Icon size={16} className="text-gold" />

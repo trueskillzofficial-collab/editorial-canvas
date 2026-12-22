@@ -8,7 +8,7 @@ interface WorkCardProps {
 
 const WorkCard = ({ work, index = 0 }: WorkCardProps) => (
   <article
-    className="card-editorial group"
+    className="reveal card-editorial group"
   >
     <div className="flex items-start gap-4 mb-4">
       <div className="w-10 h-10 rounded-sm bg-secondary flex items-center justify-center shrink-0 group-hover:bg-gold/10 transition-colors">

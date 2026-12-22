@@ -25,7 +25,7 @@ const Recensioni = () => {
                 .map((review, i) => (
                   <blockquote
                     key={review.id}
-                    className="card-editorial"
+                    className="reveal card-editorial"
                   >
                     <p className="text-body text-sm md:text-base italic leading-relaxed text-foreground/80 mb-4">
                       "{review.text}"

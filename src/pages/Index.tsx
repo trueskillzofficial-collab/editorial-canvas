@@ -81,7 +81,7 @@ const Index = () => {
             return (
               <div
                 key={item.id}
-                className="card-editorial cursor-pointer group"
+                className="reveal card-editorial cursor-pointer group"
                 onClick={() => setActiveVideo(item)}
               >
                 <div className="relative aspect-video bg-muted rounded-sm overflow-hidden mb-4">
@@ -111,7 +111,7 @@ const Index = () => {
           {reviews.map((review, i) => (
             <blockquote
               key={review.id}
-              className="card-editorial text-center"
+              className="reveal card-editorial text-center"
             >
               <p className="text-body text-sm md:text-base italic leading-relaxed text-foreground/80 mb-4">
                 "{review.text}"

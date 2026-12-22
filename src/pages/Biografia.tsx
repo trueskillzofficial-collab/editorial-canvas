@@ -273,7 +273,7 @@ const Biografia = () => {
       {/* Editorial photo spread - first pair */}
       <SectionBlock variant="alternate">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <div>
+          <div className="reveal">
             <img
               src={bioImages[0].src}
               width={bioImages[0].width}
@@ -284,7 +284,7 @@ const Biografia = () => {
             />
             <p className="text-xs text-muted-foreground italic mt-3">{bioImages[0].caption}</p>
           </div>
-          <div>
+          <div className="reveal">
             <img
               src={bioImages[1].src}
               width={bioImages[1].width}
@@ -306,7 +306,7 @@ const Biografia = () => {
       {/* Full-width editorial image */}
       <SectionBlock variant="alternate">
         <div
-          className="max-w-3xl mx-auto"
+          className="reveal max-w-3xl mx-auto"
         >
           <img
             src={bioImages[2].src}
@@ -339,7 +339,7 @@ const Biografia = () => {
             </p>
           </div>
           <div
-            className="md:col-span-2"
+            className="reveal md:col-span-2"
           >
             <img
               src={bioImages[3].src}
@@ -358,6 +358,7 @@ const Biografia = () => {
           {alunniImages.map((img, i) => (
             <div
               key={i}
+              className="reveal"
             >
               <img
                 src={img.src}
@@ -374,7 +375,7 @@ const Biografia = () => {
       {/* Varsavia full-width */}
       <SectionBlock variant="alternate">
         <div
-          className="max-w-4xl mx-auto"
+          className="reveal max-w-4xl mx-auto"
         >
           <img
             src={bioImages[4].src}
@@ -397,7 +398,7 @@ const Biografia = () => {
       {/* Awards gallery + list */}
       <SectionBlock title="Premi e Riconoscimenti">
         <div
-          className="text-center -mt-8 mb-12 max-w-3xl mx-auto"
+          className="reveal text-center -mt-8 mb-12 max-w-3xl mx-auto"
         >
           <p className="text-display text-2xl md:text-3xl font-semibold text-gold mb-6">
             Un percorso costellato di successi
@@ -412,6 +413,7 @@ const Biografia = () => {
           {premiPerOpera.map((gruppo, gi) => (
             <div
               key={gi}
+              className="reveal"
             >
               <h3 className="text-display text-lg md:text-xl font-semibold text-foreground uppercase tracking-wide mb-1">
                 {gruppo.opera} <span className="text-gold">— Premi conseguiti</span>
@@ -434,6 +436,7 @@ const Biografia = () => {
           {bioImages.slice(5).map((img, i) => (
             <div
               key={i}
+              className="reveal"
             >
               <img
                 src={img.src}

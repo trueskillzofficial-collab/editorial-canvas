@@ -8,7 +8,7 @@ interface PoemCardProps {
 
 const PoemCard = ({ title, theme, text, index = 0 }: PoemCardProps) => (
   <article
-    className="card-editorial"
+    className="reveal card-editorial"
   >
     <span className="text-xs font-medium tracking-[0.2em] uppercase text-gold mb-2 block">{theme}</span>
     <h3 className="text-display text-2xl font-semibold text-foreground mb-4 italic">{title}</h3>

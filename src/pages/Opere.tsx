@@ -41,7 +41,7 @@ const Opere = () => {
               {grouped[genre].map((work, i) => (
                 <div
                   key={work.id}
-                  className="flex flex-col items-center text-center gap-3 cursor-pointer group"
+                  className="reveal flex flex-col items-center text-center gap-3 cursor-pointer group"
                   onClick={() => setSelectedWork(work)}
                 >
                   <div className="transition-transform duration-200 group-hover:scale-105">

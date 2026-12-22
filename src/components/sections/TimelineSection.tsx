@@ -13,7 +13,7 @@ const TimelineSection = ({ sections }: TimelineSectionProps) => (
       {sections.map((section, i) => (
         <div
           key={section.id}
-          className={`relative flex flex-col md:flex-row gap-6 md:gap-12 ${
+          className={`reveal relative flex flex-col md:flex-row gap-6 md:gap-12 ${
             i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
           }`}
         >

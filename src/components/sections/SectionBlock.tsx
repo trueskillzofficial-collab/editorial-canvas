@@ -24,7 +24,7 @@ const SectionBlock = ({
     <div className="container-editorial">
       {(title || subtitle) && (
         <div
-          className="text-center mb-12 md:mb-16"
+          className="reveal text-center mb-12 md:mb-16"
         >
           {title && <h2 className="heading-editorial mb-4">{title}</h2>}
           <div className="divider-gold mb-4" />

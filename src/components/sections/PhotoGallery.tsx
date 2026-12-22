@@ -22,7 +22,7 @@ const PhotoGallery = ({
     {photos.map((photo, i) => (
       <figure
         key={photo.src}
-        className="mb-6 break-inside-avoid"
+        className="reveal mb-6 break-inside-avoid"
       >
         <img
           src={photo.src}

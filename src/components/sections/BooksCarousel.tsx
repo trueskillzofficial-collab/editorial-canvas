@@ -20,7 +20,7 @@ const BooksCarousel = ({ works }: BooksCarouselProps) => {
   };
 
   return (
-    <div className="relative group">
+    <div className="reveal relative group">
       {/* Navigation buttons */}
       <button
         onClick={() => scroll("left")}

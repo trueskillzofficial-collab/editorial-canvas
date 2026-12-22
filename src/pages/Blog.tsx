@@ -52,6 +52,7 @@ const Blog = () => {
             {posts.map((post, i) => (
               <article
                 key={post.id}
+                className="reveal"
               >
                 <Link
                   to={`/blog/${post.slug}`}

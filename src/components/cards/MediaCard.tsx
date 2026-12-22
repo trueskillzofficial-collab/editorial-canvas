@@ -17,7 +17,7 @@ const MediaCard = ({ item, index = 0, onPlay }: MediaCardProps) => {
 
   return (
     <article
-      className="card-editorial group cursor-pointer"
+      className="reveal card-editorial group cursor-pointer"
       onClick={() => {
         if (item.type === "article") {
           window.open(item.url, "_blank", "noopener,noreferrer");
