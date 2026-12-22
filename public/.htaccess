@@ -6,10 +6,22 @@
   # Questo permette a nicolaprebenna.it/cms di funzionare senza interferenze
   RewriteRule ^cms($|/) - [L]
 
+  # File di build non piu' esistenti: 404 vero, non index.html al posto di un .js
+  RewriteRule ^assets/ - [L]
+
   # 2. GESTIONE REFRESH REACT
   # Se il file o la cartella non esistono fisicamente, manda tutto a index.html
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]
+</IfModule>
+
+# CACHE: la pagina va sempre ricontrollata col server, cosi' dopo ogni deploy
+# i visitatori vedono subito la versione nuova. (I file in /assets hanno un
+# .htaccess proprio.) Le pagine WordPress sono .php e non sono toccate.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
 </IfModule>

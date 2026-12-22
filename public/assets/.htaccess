@@ -1,0 +1,6 @@
+# Nomi con hash: cambiano a ogni modifica, quindi si possono tenere a lungo.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|jpe?g|png|webp|svg|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
